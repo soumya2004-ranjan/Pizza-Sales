@@ -49,13 +49,7 @@ The goal of this project was to transform raw pizza sales data into a decision-r
 └── README.md                     # Project documentation
 ```
 
-## 📈 Dashboard Preview
 
-*(Add a screenshot of your Power BI dashboard here)*
-
-```
-![Dashboard Preview](path/to/screenshot.png)
-```
 
 ## 💡 Key Insights
 
